@@ -83,3 +83,15 @@ h2, .card h3 {
         margin: 15px;
     }
 }
+.dark {
+    background-color: black;
+    color: white;
+}
+#topBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    cursor: pointer;
+}

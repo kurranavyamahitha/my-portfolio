@@ -8,6 +8,7 @@
 </head>
 
 <body>
+    <button onclick="changeMode()">Dark/Light Mode</button>
 
 <header>
     <h1>MY PORTFOLIO</h1>
@@ -96,6 +97,11 @@
 
     
     <p><b>Location:</b> Hyderabad, Telangana</p>
+    <form onsubmit="return validateForm()">
+    <input type="email" id="email" placeholder="Enter your email">
+    <button type="submit">Submit</button>
+    <p id="error"></p>
+</form>
 
     
 </section>
@@ -103,6 +109,8 @@
 <footer>
     <p>© 2026 My Portfolio | Kurra Navya Mahitha</p>
 </footer>
+<button onclick="topFunction()" id="topBtn">Back to Top</button>
+<script src="script.js"></script>
 
 </body>
 </html>
